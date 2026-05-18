@@ -18,7 +18,7 @@ gem "image_processing", "~> 1.12"
 
 gem "tzinfo-data", platforms: %i[ mingw mswin x64_mingw jruby ]
 
-gem "faraday", "~> 2.9"
+gem "faraday", "~> 2.14"
 gem "faraday-retry", "~> 2.2"
 gem "nokogiri", "~> 1.16"
 gem "roo", "~> 3.0"
